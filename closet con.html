@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLOSET CON</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body {margin:0;font-family:'Poppins',sans-serif;background:#FAFAFA;color:#1C1C1C;}
+    header {background:#1C1C1C;color:#fff;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;}
+    header h1 {font-family:'Playfair Display', serif;margin:0;font-size:1.5rem;}
+    nav a {color:#fff;text-decoration:none;margin:0 1rem;}
+    .hero {background:url('https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=1350&q=80') no-repeat center/cover;height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;text-align:center;padding:1rem;}
+    .hero h2 {font-size:3rem;margin:0;}
+    .hero p {font-size:1.2rem;margin:1rem 0;}
+    .hero button {background:#E63946;color:#fff;padding:0.8rem 1.5rem;border:none;border-radius:30px;cursor:pointer;font-size:1rem;}
+    section {padding:4rem 2rem;max-width:1200px;margin:auto;}
+    h2.section-title {font-family:'Playfair Display',serif;font-size:2rem;margin-bottom:2rem;text-align:center;}
+    .products {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;}
+    .product-card {background:#fff;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1);overflow:hidden;transition:transform 0.3s;}
+    .product-card:hover {transform:translateY(-5px);}
+    .product-card img {width:100%;height:300px;object-fit:cover;}
+    .product-card .content {padding:1rem;}
+    .product-card h3 {margin:0;font-size:1.2rem;}
+    .product-card p {margin:0.5rem 0;color:#555;}
+    .product-card button {margin-top:0.5rem;background:#E63946;color:#fff;padding:0.5rem 1rem;border:none;border-radius:5px;cursor:pointer;}
+    .lookbook {display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem;}
+    .lookbook img {width:100%;border-radius:12px;object-fit:cover;height:400px;}
+    .about {text-align:center;max-width:800px;margin:auto;}
+    .contact {display:grid;grid-template-columns:1fr 1fr;gap:2rem;}
+    .contact-form {display:flex;flex-direction:column;}
+    .contact-form input, .contact-form textarea, .contact-form select {margin-bottom:1rem;padding:0.8rem;border:1px solid #ccc;border-radius:6px;}
+    .contact-form button {background:#E63946;color:#fff;border:none;padding:0.8rem;border-radius:6px;cursor:pointer;}
+    footer {background:#1C1C1C;color:#fff;text-align:center;padding:2rem;}
+    @media(max-width:768px){.contact{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CLOSET CON</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Wear Your Confidence</h2>
+    <p>Trend-forward apparel designed for comfort, quality, and everyday style.</p>
+    <button>Shop the Collection</button>
+  </section>
+
+  <section id="shop">
+    <h2 class="section-title">Our Collection</h2>
+    <div class="products">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1618354691447-f8c1846b4083?auto=format&fit=crop&w=800&q=80" alt="Hoodie">
+        <div class="content">
+          <h3>Street Essential Hoodie</h3>
+          <p>Oversized unisex hoodie, heavy cotton blend.</p>
+          <p><strong>₹1,999</strong></p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1542060748-10c28b62716d?auto=format&fit=crop&w=800&q=80" alt="Denim Jacket">
+        <div class="content">
+          <h3>Everyday Denim Jacket</h3>
+          <p>Classic fit denim jacket with modern cut.</p>
+          <p><strong>₹2,499</strong></p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1618354691578-50c7a22ccf7f?auto=format&fit=crop&w=800&q=80" alt="Graphic Tee">
+        <div class="content">
+          <h3>Graphic Oversized Tee</h3>
+          <p>100% cotton tee with minimalist design.</p>
+          <p><strong>₹899</strong></p>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lookbook">
+    <h2 class="section-title">Lookbook</h2>
+    <div class="lookbook">
+      <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80" alt="Look 1">
+      <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47?auto=format&fit=crop&w=800&q=80" alt="Look 2">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" alt="Look 3">
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Us</h2>
+    <div class="about">
+      <p>Closet Con started with one belief: fashion should be bold, accessible, and true to your vibe. We’re not just selling clothes — we’re creating a community of confident individuals who use fashion as self-expression.</p>
+      <ul style="text-align:left;max-width:500px;margin:2rem auto;">
+        <li>Weekly drops of limited-edition streetwear.</li>
+        <li>Sustainable fabric choices where possible.</li>
+        <li>Mix of bold statement pieces and versatile basics.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact">
+      <div>
+        <p><strong>Store Address:</strong> 21B Urban Plaza, Indiranagar, Bengaluru — 560038</p>
+        <p><strong>Phone:</strong> +91 91111 22222</p>
+        <p><strong>Email:</strong> support@closetcon.example.com</p>
+        <p><strong>Instagram:</strong> @closetcon</p>
+        <iframe src="https://maps.google.com/maps?q=Bengaluru&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;"></iframe>
+      </div>
+      <form class="contact-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone (optional)">
+        <textarea rows="5" placeholder="Message / Order Inquiry" required></textarea>
+        <select>
+          <option>Email</option>
+          <option>Phone</option>
+        </select>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Closet Con. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
